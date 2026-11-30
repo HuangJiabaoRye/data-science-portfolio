@@ -2,6 +2,6 @@
 
 My data science portfolio, published with GitHub Pages.
 
-- **Live site:** https://Rye11.github.io/data-science-portfolio/
+- **Live site:** https://huangjiabaorye.github.io/data-science-portfolio/
 - **Entry file:** `index.md` (rendered by GitHub Pages as the homepage)
-- **Showcase project:** [data-science-project](https://github.com/Rye11/data-science-project) — "Hit or Miss: Visualizing What Makes a Film a Success"
+- **Showcase project:** [data-science-project](https://github.com/HuangJiabaoRye/data-science-project) — "Hit or Miss: Visualizing What Makes a Film a Success"
