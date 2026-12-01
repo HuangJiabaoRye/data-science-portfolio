@@ -137,12 +137,17 @@ The findings are presented interactively in a Streamlit app
 under live decade/genre filters, and the **Story** tab walks through the
 five findings above, one figure and one takeaway each.
 
-## One limitation (stated honestly)
+## Limitations (stated honestly)
 
-The dataset ends in 2017, before the streaming era — so the patterns are
-best read as the economics of the theatrical century, not a forecast of
-the streaming market. Popularity and vote count also accrue partly *after*
-release.
+- **Dataset cutoff:** the data ends in 2017, before the streaming era — the
+  patterns are best read as the economics of the theatrical century, not a
+  forecast of the streaming market.
+- **Post-release signals:** popularity and vote count accrue partly *after*
+  release, so those correlations are trajectory patterns, not reliable
+  pre-release predictors.
+- **Sample coverage:** the dataset reflects what TMDB catalogues — 93.4%
+  of films are English-language and 82.4% are US productions, so
+  non-Hollywood, independent and regional films are underrepresented.
 
 ## Repository
 
